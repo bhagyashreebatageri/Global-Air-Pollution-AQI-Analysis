@@ -28,10 +28,7 @@ The project aims to explore pollution patterns, geographical variations, air qua
 ## 📊 Interactive Dashboard
 
 🔗 [View Live Tableau Dashboard](https://public.tableau.com/app/profile/bhagyashree.madyal/viz/GlobalAirPollutionandAirQualityIndexAnalysis/GlobalAirQualityDashboard)
-https://chatgpt.com/library?file_id=libfile_7a2d253c00e481918406abe62452e365&account_id=personal
-https://chatgpt.com/library?file_id=libfile_a9c4f17a66288191a02d8829be04784d&account_id=personal
-https://chatgpt.com/library?file_id=libfile_61538d1125b08191a323c3a902252367&account_id=personal
-https://chatgpt.com/library?file_id=libfile_6c19f97bbdd481918f5d0d73eacd9c6f&account_id=personal
+
 
 
 ## 📈 Analysis Areas
